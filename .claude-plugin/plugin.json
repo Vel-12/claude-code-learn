@@ -1,0 +1,23 @@
+{
+  "name": "claude-code-learn",
+  "version": "1.0.0",
+  "description": "Interactive learning bootcamp engine — structured curriculum, progressive .md notes, hands-on exercises, and AI-powered review. Learn any topic from first principles to mastery.",
+  "author": {
+    "name": "Tesla"
+  },
+  "homepage": "https://github.com/Tesla/claude-code-learn",
+  "repository": "https://github.com/Tesla/claude-code-learn",
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "bootcamp",
+    "education",
+    "curriculum",
+    "study-notes",
+    "hands-on",
+    "self-paced",
+    "tutor",
+    "claude-code"
+  ],
+  "skills": ["./skills/"]
+}

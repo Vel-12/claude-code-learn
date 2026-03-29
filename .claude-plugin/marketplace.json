@@ -1,0 +1,40 @@
+{
+  "name": "claude-code-learn",
+  "owner": {
+    "name": "Tesla"
+  },
+  "metadata": {
+    "description": "Interactive learning bootcamp engine for Claude Code — structured curriculum, progressive notes, hands-on practice, and review"
+  },
+  "plugins": [
+    {
+      "name": "claude-code-learn",
+      "source": "./",
+      "description": "A structured learning bootcamp engine that turns Claude Code into a personal tutor. Generates curriculum, teaches progressively via .md files, includes hands-on exercises, and reviews your work.",
+      "author": {
+        "name": "Tesla"
+      },
+      "homepage": "https://github.com/Tesla/claude-code-learn",
+      "repository": "https://github.com/Tesla/claude-code-learn",
+      "license": "MIT",
+      "keywords": [
+        "learning",
+        "bootcamp",
+        "education",
+        "curriculum",
+        "study-notes",
+        "hands-on",
+        "self-paced",
+        "tutor"
+      ],
+      "category": "education",
+      "tags": [
+        "learning",
+        "bootcamp",
+        "education",
+        "skills",
+        "study-notes"
+      ]
+    }
+  ]
+}
