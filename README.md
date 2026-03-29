@@ -86,7 +86,7 @@ Each topic file follows the **Guided Notebook** format:
 
 ```bash
 # Add this repo as a marketplace
-claude plugin marketplace add https://github.com/<your-username>/claude-code-learn
+claude plugin marketplace add https://github.com/Vel-12/claude-code-learn
 
 # Install the plugin
 claude plugin install claude-code-learn@claude-code-learn
@@ -97,7 +97,7 @@ claude plugin install claude-code-learn@claude-code-learn
 Clone this repo and copy the skills to your Claude Code config:
 
 ```bash
-git clone https://github.com/<your-username>/claude-code-learn.git
+git clone https://github.com/Vel-12/claude-code-learn.git
 cp -r claude-code-learn/skills/* ~/.claude/skills/
 ```
 
